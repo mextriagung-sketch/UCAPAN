@@ -336,7 +336,7 @@ export default function App() {
               transition={{ delay: 1.2 }}
               className="text-white/80 text-xs tracking-[0.3em] uppercase font-sans font-bold mb-1"
             >
-              Keluarga Besar
+              
             </motion.p>
             <motion.h2 
               initial={{ opacity: 0, y: 10 }}
